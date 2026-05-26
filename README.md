@@ -1,27 +1,37 @@
-# AngularApiJsonp
+# 🚀 Angular JSONPlaceholder Client
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 12.2.18.
+Aplicación en Angular 12 que consume la API de JSONPlaceholder para mostrar posts con una arquitectura escalable y modular.
 
-## Development server
+---
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+## 🧠 Arquitectura del proyecto
 
-## Code scaffolding
+- 🧩 Core Module: interceptores y configuración global  
+- 🔁 Shared Module: pipes, componentes reutilizables  
+- 📦 Feature Module (Posts): módulo lazy loaded  
+- 🌐 Services: comunicación con API REST  
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+---
 
-## Build
+## ⚙️ Características
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+- 🔐 HTTP Interceptors (Auth + Headers)
+- ⚡ Lazy Loading
+- 🧪 Pipe personalizado (Day Pipe)
+- 📡 Consumo de API REST
+- 🧱 Arquitectura modular tipo producción
+- 🧭 Routing por módulo
 
-## Running unit tests
+---
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## 🛠️ Tecnologías
 
-## Running end-to-end tests
+- 🅰️ Angular 12  
+- ⚡ TypeScript  
+- 🔄 RxJS  
+- 🌐 HttpClient  
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+---
 
-## Further help
+## 📁 Estructura
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
