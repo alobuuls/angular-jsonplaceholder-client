@@ -1,0 +1,31 @@
+<h1>
+  {{ '29/febrero/01' | day:'The day is' }}
+</h1>
+
+<h1>
+  Posts
+</h1>
+
+<h1 *ngIf="loading">
+  Loading...
+</h1>
+
+<h1 *ngIf="error">
+  {{ error }}
+</h1>
+
+<h1 *ngIf="posts.length === 0">
+  No se han encontrado posts
+</h1>
+
+<div *ngIf="posts.length && !loading">
+  <ng-container *ngFor="let p of posts">
+    <h1 style="color:brown">
+      {{ p.title }}
+    </h1>
+
+    <p>
+      {{ p.body }}
+    </p>
+  </ng-container>
+</div>
