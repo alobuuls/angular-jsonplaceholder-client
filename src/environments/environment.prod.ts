@@ -1,4 +1,4 @@
 export const environment = {
   production: true,
-  baseUrl: 'https://jsonplaceholder.typicode.com/posts'
+  apiJsonEndpointBaseUrl: 'https://jsonplaceholder.typicode.com'
 };
