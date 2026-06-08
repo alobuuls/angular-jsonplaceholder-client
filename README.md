@@ -1,22 +1,66 @@
-# 🚀 Angular JSONPlaceholder Client
+<h1 align="center">📰 Angular JSONPlaceholder Client</h1>
 
-Aplicación desarrollada en **Angular 12** que consume la API de **JSONPlaceholder** para visualizar publicaciones utilizando una arquitectura modular, escalable y orientada a buenas prácticas.
+<p align="center">
+  <img src="https://img.shields.io/badge/Angular-12-DD0031?logo=angular&logoColor=white" alt="Angular" />
+  <img src="https://img.shields.io/badge/TypeScript-4.x-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/API-JSONPlaceholder-orange" alt="JSONPlaceholder API" />
+  <img src="https://img.shields.io/badge/Status-Completed-brightgreen" alt="Completed" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/alobuuls/angular-jsonplaceholder-client" target="_blank"><img src="https://img.shields.io/badge/GitHub-Repository-181717?logo=github&logoColor=white" alt="Repository" /></a>
+  <a href="https://github.com/alobuuls/angular-jsonplaceholder-client/stargazers" target="_blank"><img src="https://img.shields.io/github/stars/alobuuls/angular-jsonplaceholder-client?style=social" alt="GitHub Stars" /></a>
+  <a href="https://github.com/alobuuls/angular-jsonplaceholder-client/commits/main" target="_blank"><img src="https://img.shields.io/github/last-commit/alobuuls/angular-jsonplaceholder-client" alt="Last Commit" /></a>
+</p>
 
 ---
 
-## ⚙️ Requisitos del sistema
+## 📑 Table of Contents
 
-Antes de ejecutar el proyecto, asegúrate de tener instalado lo siguiente:
+* [📰 Angular JSONPlaceholder Client](#-angular-jsonplaceholder-client)
+  * [🌐 Live Demo](#-live-demo)
+  * [📖 Description](#-description)
+  * [⚙️ System Requirements](#️-system-requirements)
+  * [🚀 Project Installation](#-project-installation)
+  * [▶️ Run the Project](#️-run-the-project)
+  * [🧠 Project Architecture](#-project-architecture)
+  * [✨ Features](#-features)
+  * [🛠 Technologies Used](#-technologies-used)
+  * [📁 Project Structure](#-project-structure)
+  * [🔥 Best Practices Implemented](#-best-practices-implemented)
+  * [🎯 Project Goal](#-project-goal)
+  * [📄 License](#-license)
 
-- 📦 **Node.js:** `v14.x` o `v16.x` *(Preferiblemente `v14.21.3`)*
+---
+
+## 🌐 Live Demo
+
+🔗 https://alobuuls.github.io/angular-jsonplaceholder-client/
+
+---
+
+## 📖 Description
+
+> [!NOTE]
+> Angular application that consumes the JSONPlaceholder API to display posts using a modular, scalable, and maintainable architecture.
+
+The project demonstrates API consumption with HttpClient, lazy-loaded modules, HTTP interceptors, custom pipes, routing organization, and reusable Angular modules following enterprise-level development practices.
+
+---
+
+## ⚙️ System Requirements
+
+Before running the project, make sure you have installed:
+
+- 📦 **Node.js:** `v12.14.x – v14.x` *(recommended: v14.21.3 LTS)*
 - 📦 **npm:** `v6+`
 - 🅰️ **Angular CLI:** `v12.x`
 
 ---
 
-## 🔍 Verificar versiones instaladas
+## 🔍 Verify Installed Versions
 
-Ejecuta los siguientes comandos en la terminal:
+Run the following commands in your terminal:
 
 ```bash
 node -v
@@ -26,16 +70,17 @@ ng version
 
 ---
 
-## 🚀 Instalación del proyecto
+## 🚀 Project Installation
 
-### 1️⃣ Clonar el repositorio
+### 1️⃣ Clone the repository
 
 ```bash
-git clone <URL_DEL_REPO>
+git clone git@github.com:alobuuls/angular-jsonplaceholder-client.git
+
 cd angular-jsonplaceholder-client
 ```
 
-### 2️⃣ Instalar dependencias
+### 2️⃣ Install dependencies
 
 ```bash
 npm install
@@ -43,112 +88,170 @@ npm install
 
 ---
 
-## ▶️ Ejecutar el proyecto
+## ▶️ Run the Project
+
+Start the development server:
 
 ```bash
 ng serve
 ```
 
-Luego abre en tu navegador:
+Then open:
 
-```bash
+```text
 http://localhost:4200
 ```
 
 ---
 
-## 🧠 Arquitectura del proyecto
+## 🧠 Project Architecture
 
-El proyecto sigue una arquitectura modular orientada a escalabilidad y mantenibilidad.
+The application follows a modular architecture focused on scalability and maintainability.
 
-### 🧩 Core Module
+### 📦 Core Module
 
-Contiene:
+Responsible for:
 
-- Interceptores HTTP
-- Configuración global
-- Servicios singleton
+* Global application configuration
+* Singleton services
+* Shared infrastructure
+* Application-level dependencies
 
-### 🔁 Shared Module
+### 📦 Shared Module
 
-Incluye:
+Responsible for:
 
-- Pipes reutilizables
-- Componentes compartidos
-- Utilidades comunes
+* Reusable pipes
+* Shared utilities
+* Common functionality
+* Cross-module resources
 
-### 📦 Feature Module (Posts)
+### 📦 Posts Module
 
-Módulo lazy loaded encargado de:
+Responsible for:
 
-- Gestión de publicaciones
-- Consumo de API
-- Routing independiente
+* Post management
+* API integration
+* Feature-specific routing
+* Lazy-loaded functionality
 
-### 🌐 Services
+### 📦 Services
 
-Encapsulan la comunicación con la API REST utilizando `HttpClient`.
+Responsible for:
 
----
+* HTTP communication
+* API abstraction
+* Data retrieval
+* Observable management
 
-## ⚙️ Características principales
+### 📦 Interceptors
 
-- 🔐 HTTP Interceptors *(Auth + Headers)*
-- ⚡ Lazy Loading
-- 🧪 Pipe personalizado *(Day Pipe)*
-- 📡 Consumo de API REST
-- 🧱 Arquitectura modular tipo producción
-- 🧭 Routing modular
-- 📂 Separación de responsabilidades
+Responsible for:
 
----
-
-## 🛠️ Tecnologías utilizadas
-
-- 🅰️ Angular 12
-- ⚡ TypeScript
-- 🔄 RxJS
-- 🌐 HttpClient
-- 🎨 SCSS
+* HTTP request customization
+* Header injection
+* Request preprocessing
+* Cross-cutting concerns
 
 ---
 
-## 📁 Estructura del proyecto
+## ✨ Features
 
-```bash
+* 📰 JSONPlaceholder posts visualization
+* 📡 REST API consumption
+* ⚡ Lazy loading modules
+* 🔐 HTTP interceptors
+* 🧪 Custom Angular pipe
+* 🧭 Modular routing
+* 🎯 Strong typing with TypeScript
+* 🔄 Reactive programming with RxJS
+* 🧩 Reusable modules
+* 🚀 Scalable architecture
+
+---
+
+## 🛠 Technologies Used
+
+| Technology | Purpose |
+|------------|----------|
+| Angular 12 | Front-End Framework |
+| TypeScript | Application Logic |
+| RxJS | Reactive Programming |
+| HttpClient | API Communication |
+| JSONPlaceholder API | Data Source |
+| HTML5 | Structure |
+| CSS3 | Styling |
+
+---
+
+## 📁 Project Structure
+
+```text
 src/
+
 ├── app/
 │   ├── core/
+│   │
+│   ├── interceptor/
+│   │   ├── auth.interceptor.ts
+│   │   └── general-headers.interceptor.ts
+│   │
+│   ├── interfaces/
+│   │   └── api-jsonplaceholder.interface.ts
+│   │
+│   ├── pages/
+│   │   └── posts/
+│   │
+│   ├── pipes/
+│   │   └── day.pipe.ts
+│   │
+│   ├── services/
+│   │   └── api-json-placeholder.service.ts
+│   │
 │   ├── shared/
-│   ├── posts/
-│   ├── app-routing.module.ts
+│   ├── app.routes.ts
 │   └── app.module.ts
-├── assets/
+│
 ├── environments/
+├── main.ts
+└── README.md
 ```
 
 ---
 
-## 📡 API utilizada
+## 🔥 Best Practices Implemented
 
-El proyecto consume la API pública:
-
-- 🌐 https://jsonplaceholder.typicode.com/
-
----
-
-## 👨‍💻 Buenas prácticas implementadas
-
-- Arquitectura modular
-- Lazy loading por funcionalidades
-- Separación de capas
-- Reutilización de componentes
-- Centralización de servicios
-- Manejo de interceptores HTTP
-- Escalabilidad orientada a proyectos enterprise
+* Modular architecture
+* Lazy loading by feature
+* Separation of concerns
+* Reusable shared modules
+* HTTP interceptor pattern
+* Service abstraction layer
+* Strong typing with interfaces
+* RxJS observable patterns
+* Scalable project organization
+* Enterprise-oriented structure
 
 ---
 
-## 📄 Licencia
+## 🎯 Project Goal
 
-Este proyecto es únicamente con fines educativos y de demostración técnica.
+Practice and strengthen Angular architecture concepts through the implementation of a client application consuming a REST API:
+
+* API Consumption
+* Angular Modules
+* Lazy Loading
+* HTTP Interceptors
+* Routing Architecture
+* RxJS Fundamentals
+* Reusable Components
+* TypeScript Interfaces
+* Scalable Front-End Development
+
+---
+
+## 📄 License
+
+This project is intended for educational and portfolio purposes.
+
+Created by **Alondra Francisco**.
